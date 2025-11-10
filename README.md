@@ -11,5 +11,5 @@ It’s a simple, clean setup designed to show backend validation and file handli
 - File uploads with Multer (supports multiple files)  
 - JSON-based mock data (no database)  
 - Modular MCR structure (Model, Controller, Routes)  
-- Centralized error handling  
+
 
